@@ -14,7 +14,7 @@ if (localPropertiesFile.exists()) {
 
 android {
     namespace 'com.flutterplaygroundbookingapp.app'
-    compileSdkVersion 34
+    compileSdkVersion 35
     ndkVersion = "26.1.10909125"
 
     sourceSets {
@@ -26,7 +26,7 @@ android {
 
         applicationId "com.flutterplaygroundbookingapp.app"
         minSdkVersion 23
-        targetSdkVersion 34
+        targetSdkVersion 35
         versionCode 1
         versionName "1.0"
         signingConfig signingConfigs.debug
@@ -61,8 +61,8 @@ flutter {
 }
 
 dependencies {
-    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.2'
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
 
 }
 
-ext.kotlin_version = '1.7.1'
+ext.kotlin_version = '2.1.0'

@@ -141,9 +141,7 @@ class _HomeContainerScreenState extends State<HomeContainerScreen> {
         return AppRoutes.historyEmptyPage;
       case BottomBarEnum.Profile:
         return AppRoutes.guestUserProfilePage;
-      default:
-        return "/";
-    }
+      }
   }
 
 
